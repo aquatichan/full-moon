@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+- Lua 5.2+ and LuaJIT: added support for empty statements, so a block can start with a semicolon and consecutive semicolons such as `;;` now parse (#345)
+  - New `Stmt::Empty` variant holding the semicolon token, gated behind the `lua52` and `luajit` feature flags. `Stmt` is `#[non_exhaustive]`, so this is not a breaking change.
+  - A single semicolon after a statement is still stored as that statement's optional semicolon, as before. Lua 5.1 and Luau still reject empty statements, since their grammars do not allow them.
+
 ## [3.2.0] - 2026-12-15
 
 ### Added
