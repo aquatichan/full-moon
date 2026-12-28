@@ -1,0 +1,48 @@
+---
+source: full-moon/tests/fail_cases.rs
+expression: tokens
+input_file: full-moon/tests/roblox_cases/fail/parser/empty-statement-1
+---
+- start_position:
+    bytes: 0
+    line: 1
+    character: 1
+  end_position:
+    bytes: 1
+    line: 1
+    character: 2
+  token_type:
+    type: Symbol
+    symbol: ;
+- start_position:
+    bytes: 1
+    line: 1
+    character: 2
+  end_position:
+    bytes: 2
+    line: 1
+    character: 3
+  token_type:
+    type: Symbol
+    symbol: ;
+- start_position:
+    bytes: 2
+    line: 1
+    character: 3
+  end_position:
+    bytes: 3
+    line: 1
+    character: 3
+  token_type:
+    type: Whitespace
+    characters: "\n"
+- start_position:
+    bytes: 3
+    line: 2
+    character: 1
+  end_position:
+    bytes: 3
+    line: 2
+    character: 1
+  token_type:
+    type: Eof
